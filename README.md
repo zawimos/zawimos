@@ -10,7 +10,6 @@ Mon laboratoire personnel : tester, apprendre, casser, recommencer.
 
 <br>
 
-[![Profile views](https://komarev.com/ghpvc/?username=zawimos&style=flat-square&color=7c3aed&label=visites)](https://github.com/zawimos)
 [![GitHub followers](https://img.shields.io/github/followers/zawimos?style=flat-square&logo=github&label=followers&color=7c3aed)](https://github.com/zawimos?tab=followers)
 
 </div>
