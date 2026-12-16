@@ -39,6 +39,10 @@ Mon laboratoire personnel : tester, apprendre, casser, recommencer.
 
 <div align="center">
 
+[![Disponibilité de github-readme-stats](https://img.shields.io/website?url=https%3A%2F%2Fgithub-readme-stats.vercel.app%2Fapi%3Fusername%3Dzawimos&label=github-readme-stats&up_message=en%20ligne&down_message=hors%20ligne&style=flat-square)](https://github.com/anuraghazra/github-readme-stats)
+
+<sub>Ce badge vérifie que <b>github-readme-stats</b> (cartes de stats et de langages) répond.</sub>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=zawimos&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=github_dark&title_color=a78bfa&icon_color=a78bfa">
   <img width="49%" alt="Statistiques GitHub de zawimos" src="https://github-readme-stats.vercel.app/api?username=zawimos&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=default&title_color=7c3aed&icon_color=7c3aed">
@@ -52,6 +56,8 @@ Mon laboratoire personnel : tester, apprendre, casser, recommencer.
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=zawimos&hide_border=true&theme=github-dark-blue&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa">
   <img width="98%" alt="Série de contributions GitHub de zawimos" src="https://streak-stats.demolab.com/?user=zawimos&hide_border=true&theme=default&ring=7c3aed&fire=7c3aed&currStreakLabel=7c3aed">
 </picture>
+
+<sub>Si les cartes ne s'affichent pas : <a href="https://github.com/zawimos?tab=repositories">mes dépôts</a> · <a href="https://github.com/zawimos">mes contributions</a></sub>
 
 </div>
 
